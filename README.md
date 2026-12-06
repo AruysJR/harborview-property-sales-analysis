@@ -50,9 +50,8 @@ harborview-property-sales-analysis/
 ├── README.md
 ├── LICENSE
 ├── Business Brief Property Sales Performance at Harborview Realty Group.pdf
-├── Dashboard/      Tableau workbook
+├── Dashboard/      Tableau workbook, dashboard screenshot
 ├── Dataset/        original and cleaned datasets
-├── Images/         dashboard screenshot
 ├── Report/         business reports (Word, PowerPoint)
 └── SQL Script/     data cleaning script
 ```
