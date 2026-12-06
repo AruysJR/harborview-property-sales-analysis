@@ -4,7 +4,7 @@ An analysis of property sales for a real estate agency. Data was cleaned in **SQ
 
 **[View the interactive Tableau dashboard](https://public.tableau.com/app/profile/aruya.promise/viz/Herborview_Realty_GroupProperty_sales_performance/Dashboard1?publish=yes)**
 
-![Harborview dashboard](Dashboard/Harborview_dashboard_overview.jpeg)
+![Harborview dashboard](Dashboard/Harborview_dashboard_overview.png)
 
 ## Problem Statement
 
